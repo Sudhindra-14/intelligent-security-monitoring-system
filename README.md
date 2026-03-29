@@ -34,5 +34,11 @@ python analyzer.py
 ## What I learned
 
 - Working with real-world data  
-- Using Python for data analysis  
-- Identifying patterns in datasets  
+- Using Python for data analysis  \
+- 
+- Identifying patterns in datasets
+
+## Future Improvements
+- Add real-time log monitoring  
+- Build a simple dashboard  
+- Improve detection logic  
